@@ -1,0 +1,21 @@
+review_text,rating,product,date,helpful_votes
+"This product is absolutely amazing! Best purchase I've ever made. Quality is outstanding and it works perfectly. Highly recommend!",5,Product A,2024-01-15,25
+"Great value for money. Does exactly what it promises. Very satisfied with my purchase. Would buy again!",4,Product A,2024-01-16,18
+"Decent product but nothing special. Works okay but the build quality could be better. Not bad for the price though.",3,Product A,2024-01-17,12
+"Disappointed with this purchase. The product broke after just one week. Customer service was not helpful at all. Waste of money!",1,Product B,2024-01-18,35
+"Excellent service and fast shipping! The product exceeded my expectations. Very happy with this purchase. Totally worth it!",5,Product B,2024-01-19,22
+"Good product overall but delivery was delayed. The item itself works fine and is of good quality. Minor issues but satisfied.",4,Product B,2024-01-20,15
+"Terrible quality! The product is completely defective and doesn't work as advertised. I want a refund immediately!",1,Product B,2024-01-21,42
+"This is a fantastic product! Love everything about it. Great features and easy to use. Best investment I've made this year!",5,Product C,2024-01-22,28
+"Okay product, nothing exceptional. It does the job but I expected more for the price. Could be improved.",3,Product C,2024-01-23,8
+"Amazing product with excellent build quality! Very satisfied with my purchase. Fast delivery and great packaging!",5,Product C,2024-01-24,31
+"The product is okay but I've seen better alternatives. Does what it says but the quality is just average.",2,Product C,2024-01-25,6
+"Absolutely love this product! It's perfect for my needs. Great customer service and the quality is exceptional!",5,Product D,2024-01-26,19
+"This was a complete waste of money. The product doesn't work at all and the company refused to help. Avoid this product!",1,Product D,2024-01-27,40
+"Great product with good features. Easy to set up and use. Recommended for anyone looking for this type of product.",4,Product D,2024-01-28,14
+"Poor quality product. The item broke after a few days of use. Very disappointed with the purchase. Not worth the money.",2,Product D,2024-01-29,29
+"Excellent quality and fast shipping! The product is exactly as described and works perfectly. Very happy with my purchase!",5,Product E,2024-01-30,23
+"Decent product but the price is a bit high for what you get. Works okay but there are better options available.",3,Product E,2024-01-31,11
+"This product is absolutely terrible! Complete garbage and a total scam. I would never recommend this to anyone. Save your money!",1,Product E,2024-02-01,45
+"Wonderful product! Great value and excellent quality. The customer service team is very helpful and responsive.",5,Product F,2024-02-02,17
+"Good product overall. Does the job well and I'm mostly satisfied. Delivery could be faster but quality is fine.",4,Product F,2024-02-03,13
